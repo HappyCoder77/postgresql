@@ -1,0 +1,25 @@
+# Git
+.git
+.gitignore
+
+# Python basura
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.env
+
+# Entornos virtuales locales (si los tienes)
+.venv/
+venv/
+env/
+.python-version
+
+# Docker y Logs
+.dockerignore
+docker-compose.yml
+*.log
+
+# Archivos de base de datos local (SQLite)
+*.sqlite3
+db.sqlite3
